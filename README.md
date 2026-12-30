@@ -12,6 +12,14 @@ curl -fsSL https://raw.githubusercontent.com/jack-clifford/career-hq/main/instal
 
 It downloads Career HQ, puts it in Applications and opens it. It never asks for your password. You can [read every line of it](install.sh) first. To update later, run the same line again. Your work stays where it is.
 
+Prefer to clone it?
+
+```bash
+git clone https://github.com/jack-clifford/career-hq.git && bash career-hq/install.sh
+```
+
+Use either line instead of the Download ZIP button. The app isn't notarized by Apple, so macOS blocks it when it comes through a web browser.
+
 Needs macOS 14 or newer. An older Mac gets the browser version.
 
 ## Windows, or without Terminal
